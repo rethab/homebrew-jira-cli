@@ -6,31 +6,30 @@ cask "jira-cli" do
     end
   end
 
-  version "3.18.0"
+  version "3.19.0"
 
   on_macos do
-    on_intel do
-      sha256 "9d231de65fed32003fb947b40edb709ffa7b734fe0050127b9dd06e62c9aed5f"
-      url "https://github.com/rethab/jira-cli/releases/download/v#{version}/jira_#{version}_macOS_x86_64.tar.gz"
-      rename "jira_3.18.0_macOS_x86_64/bin/jira", "bin/jira"
-    end
     on_arm do
-      sha256 "127082b46109f21203cfb1077c049f43dccd1e24c524c0e6ff6fa7cc4a241a45"
+      sha256 "caf2c3d898b2b0a3e22ce980106b424ccd7abd4f1980d41e233b8ebdf56c30b2"
       url "https://github.com/rethab/jira-cli/releases/download/v#{version}/jira_#{version}_macOS_arm64.tar.gz"
-      rename "jira_3.18.0_macOS_arm64/bin/jira", "bin/jira"
+      rename "jira_3.19.0_macOS_arm64/bin/jira", "bin/jira"
+    end
+    on_intel do
+      sha256 "45b47862ffe503605beaf7c0f29077ff159b9769bb38311f64b62e7daa8b5a5e"
+      url "https://github.com/rethab/jira-cli/releases/download/v#{version}/jira_#{version}_macOS_x86_64.tar.gz"
+      rename "jira_3.19.0_macOS_x86_64/bin/jira", "bin/jira"
     end
   end
-
   on_linux do
-    on_intel do
-      sha256 "f3cdc936c64e8ce20a7d48b44bd9b868c8e81cb3dc16830f53ff81817275d8bd"
-      url "https://github.com/rethab/jira-cli/releases/download/v#{version}/jira_#{version}_linux_x86_64.tar.gz"
-      rename "jira_3.18.0_linux_x86_64/bin/jira", "bin/jira"
-    end
     on_arm do
-      sha256 "da9981e3bc3f27a1c059ef5326d42b805725484e1991267790b5eb518df17c99"
+      sha256 "92f4bff550b857f7a8b7e69c488071d52adb866b58f561f3d72fe5bfda2994d5"
       url "https://github.com/rethab/jira-cli/releases/download/v#{version}/jira_#{version}_linux_arm64.tar.gz"
-      rename "jira_3.18.0_linux_arm64/bin/jira", "bin/jira"
+      rename "jira_3.19.0_linux_arm64/bin/jira", "bin/jira"
+    end
+    on_intel do
+      sha256 "b374be21b05c1519ac4c25f534c3695a0bc3a391d8995ae36227027df5d5fe9f"
+      url "https://github.com/rethab/jira-cli/releases/download/v#{version}/jira_#{version}_linux_x86_64.tar.gz"
+      rename "jira_3.19.0_linux_x86_64/bin/jira", "bin/jira"
     end
   end
 
@@ -50,6 +49,5 @@ cask "jira-cli" do
   generate_completions_from_executable "bin/jira", "completion",
     shells: [:bash, :zsh, :fish]
 
-  # No zap stanza required
-
+  zap :not_required
 end
