@@ -6,30 +6,30 @@ cask "jira-cli" do
     end
   end
 
-  version "3.21.0"
+  version "3.22.0"
 
   on_macos do
     on_arm do
-      sha256 "b022da4028c47e8bbe87aafe406655b8303f151a9d35e535db7571ee8bbdda70"
+      sha256 "a7d834b5a0728321b3ab85ac9cb2cb238eec19e671c33447ab207d7ece7e9ce5"
       url "https://github.com/rethab/jira-cli/releases/download/v#{version}/jira_#{version}_macOS_arm64.tar.gz"
-      rename "jira_3.21.0_macOS_arm64/bin/jira", "bin/jira"
+      rename "jira_3.22.0_macOS_arm64/bin/jira", "bin/jira"
     end
     on_intel do
-      sha256 "11c7b1664842a08111e65ba7cd7a6e195e3ec9219646298483d639f8394b584d"
+      sha256 "a25d880a4eb88cba75bc0c9a8cf2051fa35c4e7a8ea29dad420d786b72efe759"
       url "https://github.com/rethab/jira-cli/releases/download/v#{version}/jira_#{version}_macOS_x86_64.tar.gz"
-      rename "jira_3.21.0_macOS_x86_64/bin/jira", "bin/jira"
+      rename "jira_3.22.0_macOS_x86_64/bin/jira", "bin/jira"
     end
   end
   on_linux do
     on_arm do
-      sha256 "21ea51bae23cf66e67608b1db3c38cb2de5cbd398e72e741fefd0e0bc186420b"
+      sha256 "15cf890838bb12fc71e5a88872f64506c0cf0f30187408462354e47c73c17bc2"
       url "https://github.com/rethab/jira-cli/releases/download/v#{version}/jira_#{version}_linux_arm64.tar.gz"
-      rename "jira_3.21.0_linux_arm64/bin/jira", "bin/jira"
+      rename "jira_3.22.0_linux_arm64/bin/jira", "bin/jira"
     end
     on_intel do
-      sha256 "855a5c45c5db9311988514625ccf5bbcd043f64bf4b58035cde01c4750e66760"
+      sha256 "e9f9c4548798acd61c59e6fb7edad241712ec56a25a6a3bfdbf0dbbeaf93fd5c"
       url "https://github.com/rethab/jira-cli/releases/download/v#{version}/jira_#{version}_linux_x86_64.tar.gz"
-      rename "jira_3.21.0_linux_x86_64/bin/jira", "bin/jira"
+      rename "jira_3.22.0_linux_x86_64/bin/jira", "bin/jira"
     end
   end
 
